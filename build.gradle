@@ -1,13 +1,13 @@
 plugins {
   id 'application'
   id 'java'
-  id 'org.springframework.boot' version '4.1.2'
+  id 'org.springframework.boot' version '4.2.0'
   id 'io.spring.dependency-management' version '1.1.7'
   id 'jacoco'
   id 'maven-publish'
   id 'com.github.ben-manes.versions' version '0.67.0'
   id 'org.cyclonedx.bom' version '3.6.1'
-  id 'com.gorylenko.gradle-git-properties' version '4.0.1'
+  id 'com.gorylenko.gradle-git-properties' version '4.0.2'
 }
 
 group = 'uk.gov.hmcts.cp'
@@ -143,7 +143,7 @@ dependencies {
 
   // Security: pin transitive tomcat-embed-core to patched version (CVE-2026-41293, -43512, et al.)
   // Brought in transitively via spring-boot-starter-web; >=11.0.0-M1,<11.0.22 are vulnerable
-  implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.29'
+  implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.30'
 
   // Security: pin transitive guava to patched version (CVE-2026-102554, unthrottled memory
   // allocation during deserialization). Brought in transitively via cp-audit-filter-springboot's
